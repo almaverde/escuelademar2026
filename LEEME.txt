@@ -1,0 +1,4 @@
+ESCUELA DE MAR — Web autónoma
+Descomprimir, respaldar el sitio anterior y subir index.html y assets/ al directorio público. No depende de contacto.html ni temporada.html. Los accesos usan Google Forms, WhatsApp, correo e Instagram oficiales. No hay formularios locales ni servidor de recepción. Verificar el formulario de inscripción con una respuesta de prueba, WhatsApp, correo, Instagram, HTTPS y visualización móvil antes de publicar. El formulario externo no pudo verificarse desde el entorno de consulta. Conservar copia de seguridad y considerar redirecciones de URLs antiguas para evitar enlaces rotos desde buscadores. Confirmar permisos de imágenes de menores.
+
+Contactos: Secretaría (+54 9 291 566-2338) exclusivamente para dudas e inscripciones de verano; Idi (+54 9 291 402-5129) para todos los demás proyectos y consultas institucionales. Google Forms sin cambios. Verificar ambos números mediante una prueba manual.
